@@ -1,0 +1,16 @@
+{
+    "Token":"610760746:AAFbwB8-MKFtsUTd0fZ2Mv2_k01CJSX2-D",
+    "Chat_Id":"675858956",
+    "Ipinfo_apiKey":"c100de32679e",
+
+    "Get_Result_Document":"off",
+    "Viewer_Information":"on",
+    "Vpn_Block":"off",
+    "Bot_ISP_Block":"off",
+    "Double_Login":"on",
+    "Antibot_Block_Result":"on",
+    "Working_Mode":"0",
+    
+    "Country_Block":"off",
+    "Country_Allow":["US","UK"]
+}
