@@ -1,6 +1,6 @@
 {
     "Token":"8343630845:AAGfWQbn0ZnU9340Gc108Q_djzb7oMC6eD4",
-    "Chat_Id":"675858956",
+    "Chat_Id":"8441185801",
     "Ipinfo_apiKey":"88740271aa8728",
 
     "Get_Result_Document":"off",
@@ -14,4 +14,5 @@
     "Country_Block":"off",
     "Country_Allow":["US","UK"]
 }
+
 
